@@ -27,12 +27,14 @@ def scatter(sample, out):
     years = sorted(sample["edition"].unique())
     old, new = (min(years), max(years)) if years else (2000, 2001)
     norm = matplotlib.colors.Normalize(old, max(old + 1, new))
-    cmap = matplotlib.colormaps["viridis"]
+    # Keep the lightest colors sufficiently dark against white paper.
+    cmap = matplotlib.colors.LinearSegmentedColormap.from_list(
+        "edition_colors", matplotlib.colormaps["viridis"](np.linspace(0.08, 0.78, 256)))
     markers = ["o", "s", "^", "D", "v", "P"]
     for ax, column, label in zip(axes, ("score_max", "score_mean"),
                                  ("Maximum Codeforces rating", "Mean Codeforces rating")):
         for i, (year, block) in enumerate(sample.groupby("edition")):
-            ax.scatter(block[column], block["performance"], s=15, alpha=0.66,
+            ax.scatter(block[column], block["performance"], s=17, alpha=0.74,
                        color=cmap(norm(year)), marker=markers[i % len(markers)],
                        linewidths=0.22, edgecolors="white", rasterized=False)
         ax.set_xlabel(label)
