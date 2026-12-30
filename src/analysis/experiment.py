@@ -252,9 +252,12 @@ def analyze(sample, coverage, expanded=None):
     for label, years in restricted.items():
         est, reps, n = macro({k: main[k] for k in years})
         robustness.append(summarize(est, reps, n, label, len(years), n >= minimum))
-    if expanded is not None and len(expanded) > len(sample):
-        alternative, _ = raw_groups(eligible_groups(expanded), bootstrap_weights(expanded))
-        supported = {k: alternative[k] for k in main if k in alternative}
+    if expanded is not None:
+        if len(expanded) > len(sample):
+            alternative, _ = raw_groups(eligible_groups(expanded), bootstrap_weights(expanded))
+            supported = {k: alternative[k] for k in main if k in alternative}
+        else:
+            supported = main
         est, reps, n = macro(supported)
         robustness.append(summarize(est, reps, n, "Verified plus probable", len(supported),
                                     n >= minimum))
