@@ -6,6 +6,7 @@ import re
 import unicodedata
 from collections import Counter, defaultdict
 from datetime import date, datetime, time, timedelta, timezone
+from functools import cache
 from html import unescape
 from pathlib import Path
 from urllib.parse import quote, unquote, urljoin
@@ -25,6 +26,8 @@ ALIASES = json.loads(Path("configs/institution_aliases.json").read_text())
 CUTOFFS = json.loads(Path("configs/contest_cutoffs.json").read_text())
 ALIAS_FILE = CACHE / "handle_aliases.json"
 HANDLE_ALIASES = json.loads(ALIAS_FILE.read_text()) if ALIAS_FILE.exists() else {}
+REGISTRATION_FILE = CACHE / "registrations.json"
+REGISTRATIONS = json.loads(REGISTRATION_FILE.read_text()) if REGISTRATION_FILE.exists() else {}
 EARLIEST_RATING = date(2010, 2, 25)
 
 
@@ -223,6 +226,7 @@ def join_roster(edition, record, rosters):
     return same_team_and_score[0] if len(same_team_and_score) == 1 else None
 
 
+@cache
 def identity(profile):
     parsed = cached(profile)
     if not parsed:
@@ -257,11 +261,18 @@ def lookup_member(member, before, local_id, snapshot=None, probable_handle=None)
         if history:
             source = MIRROR_SOURCE
     selected = select_rating(json.loads(history)["result"], before) if history else None
+    registration = REGISTRATIONS.get(original_handle, {})
     if handle and selected is None:
-        reason = "no_eligible_update" if history else "history_unavailable"
+        registered = registration.get("registered")
+        if not history and isinstance(registered, int) and registered >= before:
+            reason = "account_registered_after_cutoff"
+        else:
+            reason = "no_eligible_update" if history else "history_unavailable"
     return {**member, "team_id": local_id, "handle": handle, "identity_status": status,
             "identity_evidence": member["profile"] if status == "verified" else "",
             "original_handle": original_handle, "handle_change_evidence": alias.get("evidence", ""),
+            "account_registration_utc_epoch": registration.get("registered"),
+            "account_registration_source": registration.get("evidence", ""),
             "missing_reason": reason, "rating": selected["newRating"] if selected else None,
             "rating_time": selected["ratingUpdateTimeSeconds"] if selected else None,
             "rating_source": source, "rating_endpoint": url, "cutoff_utc_epoch": int(before)}

@@ -11,8 +11,9 @@ data:
 acquire:
 	$(PYTHON) -m src.collection.archive
 	$(PYTHON) -m src.collection.history
-	$(PYTHON) -m src.collection.fetch
-	$(PYTHON) -m src.collection.handle_aliases
+	$(PYTHON) -m src.collection.fetch --profiles-only
+	$(PYTHON) -m src.processing.assemble
+	$(PYTHON) -m src.collection.finish_histories
 	$(PYTHON) -m src.processing.assemble
 
 freeze:

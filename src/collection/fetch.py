@@ -106,7 +106,7 @@ def handles(profile):
 
 def rating(handle):
     url = f"https://codeforces.com/api/user.rating?handle={quote(handle)}"
-    raw = fetch(url, 2.2)
+    raw = fetch(url, 2.08)
     return json.loads(raw)["result"] if raw else None
 
 

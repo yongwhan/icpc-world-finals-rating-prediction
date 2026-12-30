@@ -28,7 +28,7 @@ The JSON object in `exclusions` classifies each ranked team once, in the followi
 | `unverified_identity` | At least one contestant lacks a single direct supported profile link. |
 | `duplicate_identity` | Multiple roster slots share a Codeforces identity. |
 | `rating_history_unavailable` | At least one history response is unavailable. |
-| `no_precontest_rating` | Recovered history supplies no unambiguous timestamped update before the cutoff. |
+| `no_precontest_rating` | The account did not exist by the cutoff, or recovered history supplies no unambiguous earlier update. |
 | `included` | All eligibility checks pass. |
 
 `data/processed/selection_*.csv` contains counts and summaries of included and excluded teams by edition, placement band, and institution continent where available. Continent is assigned using the public roster's country field and is a proxy for qualification region. An unknown continent is retained as a category. Placement bands refer to normalized placement, with 75–100 representing the top band.
