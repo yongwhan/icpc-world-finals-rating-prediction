@@ -1,0 +1,33 @@
+# Can Individual Ratings Predict ICPC Team Success?
+
+This study compares two fixed ways of aggregating individual Codeforces ratings for International Collegiate Programming Contest (ICPC) World Finals teams. Each team has three contestants. The response is normalized within-edition placement. The primary estimate is the equal-edition mean difference in Kendall's tau-b, using the same complete cases for the two scoring rules.
+
+## Reproduce the analysis
+
+Python 3.12 and make are required. Create an isolated environment from the pinned requirements.
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+make reproduce PYTHON=.venv/bin/python
+```
+
+`make data` verifies the frozen data checksums. `make analysis` regenerates the statistical CSVs. `make figures` regenerates vector and raster figures and the manuscript's LaTeX table fragments. `make test` runs the integrity and reproduction checks. These commands run offline after installing dependencies. The data dictionary documents denominators, missingness, and outputs.
+
+## Rebuild the data from public sources
+
+```sh
+make acquire PYTHON=.venv/bin/python
+make freeze PYTHON=.venv/bin/python
+make reproduce PYTHON=.venv/bin/python
+```
+
+The acquisition is resumable using a private `.cache/` directory. Standings are selected using the edition source ledger and the scoreboard mapping in `configs/`. Published final scoreboards have priority where available and checked. The ICPC public standings API covers some editions and also exposes awards ranks, which can differ from numerical scoreboard placement. Older archived standings and partial winners records stay in the source inventory. The Dubai edition labeled 2026 was postponed to April 2027.
+
+The first stage locates roster URLs through the [Hall of Fame series index](https://cphof.org/contest/icpc). A contestant must have an explicit Codeforces profile link on their roster member page. The acquisition makes no approximate personal-name joins. It retrieves each distinct historical rating endpoint serially, with at least two seconds between requests. Live rebuilds can take over an hour and may differ from the frozen matrix if public sources change. The eligibility cutoff uses the published contest start where available and local midnight otherwise. The cutoff configuration records the timing evidence and time zone.
+
+The optional public [API snapshot](https://codeforces.com/topic/158208/en1?mobile=false) was collected on 25–30 September 2026. To use it, download `userdata.tar.xz` from the author's download link to a local directory, verify its digest against the study source metadata, then run `python -m src.collection.rating_snapshot /path/to/userdata.tar.xz .cache/rating_snapshot.sqlite` before `make acquire`. Use the same Python as the main environment. Snapshot histories are selected by handle and can be checked against the live endpoint. The raw source archives and identifiable linkage audit stay in private local directories. See [data access and reuse](DATA_LICENSE.md).
+
+## Interpretation
+
+The uncertainty calculation is paired. All appearances connected by a recurring verified contestant share a bootstrap weight, and correlations are calculated within each edition. Intervals describe uncertainty conditional on the observed editions and linkage sample. The complete-case coverage and selection tables are needed when interpreting any ranking difference. The comparison is retrospective and involves no model fitting.

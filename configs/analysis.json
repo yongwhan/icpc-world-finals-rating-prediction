@@ -1,0 +1,9 @@
+{
+  "seed": 28122026,
+  "bootstrap_replicates": 2500,
+  "minimum_teams_for_correlation": 3,
+  "subgroup_cutpoints": [2000, 2500],
+  "recent_editions": 5,
+  "higher_coverage_percent": 25,
+  "minimum_valid_bootstrap_fraction": 0.90
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite the version used to regenerate your results.
+title: "Can Individual Ratings Predict ICPC Team Success? A Comparison of Maximum and Mean Codeforces Ratings"
+type: software
+authors:
+  - family-names: Lim
+    given-names: Christian Yongwhan
+repository-code: "https://github.com/yongwhan/icpc-world-finals-rating-prediction"
+license: MIT

@@ -1,0 +1,17 @@
+{
+  "2011": {"timezone": "America/New_York"},
+  "2012": {"timezone": "Europe/Warsaw"},
+  "2013": {"timezone": "Europe/Moscow"},
+  "2014": {"timezone": "Asia/Yekaterinburg"},
+  "2015": {"timezone": "Africa/Casablanca"},
+  "2016": {"timezone": "Asia/Bangkok"},
+  "2017": {"timezone": "America/Denver", "start_utc": "2017-05-24T14:45:00+00:00", "source": "https://icpc-contest-archive.github.io/contests/source/c3043852e842/index.html"},
+  "2018": {"timezone": "Asia/Shanghai", "start_utc": "2018-04-19T02:00:00+00:00", "source": "https://codeforces.com/blog/entry/58990"},
+  "2019": {"timezone": "Europe/Lisbon", "start_utc": "2019-04-04T10:00:00+00:00", "source": "https://www.up.pt/arquivoweb/icpc2019uppt/schedule/index.html"},
+  "2020": {"timezone": "Europe/Moscow", "start_utc": "2021-10-05T05:30:00+00:00", "source": "https://codeforces.com/blog/entry/95641"},
+  "2021": {"timezone": "Asia/Dhaka", "start_utc": "2022-11-10T05:00:00+00:00", "source": "https://codeforces.com/blog/entry/108890"},
+  "2022": {"timezone": "Africa/Cairo", "start_utc": "2024-04-18T10:00:00+00:00", "source": "https://codeforces.com/blog/entry/128559"},
+  "2023": {"timezone": "Africa/Cairo", "start_utc": "2024-04-18T10:00:00+00:00", "source": "https://codeforces.com/blog/entry/128559"},
+  "2024": {"timezone": "Asia/Almaty", "start_utc": "2024-09-19T06:00:00+00:00", "source": "https://codeforces.com/blog/entry/134044"},
+  "2025": {"timezone": "Asia/Baku", "start_utc": "2025-09-04T07:00:00+00:00", "source": "https://codeforces.com/blog/entry/145994"}
+}
