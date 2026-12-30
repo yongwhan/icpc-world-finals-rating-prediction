@@ -13,6 +13,7 @@ One row in `data/processed/complete_cases.csv` is one team appearance with three
 | `score_max` | Maximum of the three eligible Codeforces ratings. |
 | `score_mean` | Arithmetic mean of the three eligible Codeforces ratings, before display rounding. |
 | `component` | Local index of connected team appearances sharing a verified Codeforces identity. Used only for paired resampling. |
+| `predicted_rank_max`, `predicted_rank_mean` | Descending score ranks among the complete cases in that edition. Equal scores share the first position they occupy. |
 
 ## Coverage and source metadata
 

@@ -77,6 +77,9 @@ class FrozenOutputs(unittest.TestCase):
         self.assertTrue(a.score_max.ge(a.score_mean).all())
         self.assertTrue(a.score_max.mod(1).eq(0).all())
         np.testing.assert_allclose(a.score_mean * 3, np.round(a.score_mean * 3))
+        for suffix in ("max", "mean"):
+            expected = a.groupby("edition")["score_" + suffix].rank(method="min", ascending=False)
+            np.testing.assert_array_equal(a["predicted_rank_" + suffix], expected)
         np.testing.assert_allclose(a.performance, 1 - (a["rank"] - 1) / (a.field_n - 1))
         comparable = self.coverage.set_index("edition").loc[a.edition.unique()]
         self.assertEqual(a.groupby("edition").size().to_dict(), comparable.complete_cases.to_dict())

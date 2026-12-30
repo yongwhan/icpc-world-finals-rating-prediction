@@ -112,7 +112,16 @@ def make_input(teams, output):
     else:
         sample["component"] = pd.Series(dtype=int)
     cols = ["edition", "rank", "field_n", "performance", "score_max", "score_mean", "component"]
-    sample[cols].to_csv(output / "complete_cases.csv", index=False)
+    sample = sample[cols + ["handles"]]
+
+    def export(frame, filename):
+        data = frame[cols].copy()
+        ratings = data.groupby("edition")[["score_max", "score_mean"]]
+        data[["predicted_rank_max", "predicted_rank_mean"]] = ratings.rank(
+            method="min", ascending=False).astype(int)
+        data.to_csv(output / filename, index=False)
+
+    export(sample, "complete_cases.csv")
     probable = teams.loc[teams["sensitivity_max"].notna()].copy()
     if len(probable):
         for field in ("max", "mean"):
@@ -120,7 +129,7 @@ def make_input(teams, output):
         probable["handles"] = probable["sensitivity_handles"]
     expanded = pd.concat([sample, probable], ignore_index=True)
     expanded["component"] = component_labels(expanded["handles"])
-    expanded[cols].to_csv(output / "verified_plus_probable.csv", index=False)
+    export(expanded, "verified_plus_probable.csv")
     ranked = teams.loc[teams["edition"].ge(2010)].copy()
     ranked["placement_group"] = pd.cut(ranked["performance"], [-0.001, .25, .5, .75, 1],
                                        labels=["0-25", "25-50", "50-75", "75-100"])
