@@ -1,14 +1,16 @@
 import unittest
 from datetime import datetime
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import pandas as pd
+from bs4 import BeautifulSoup
 
 from src.analysis.experiment import (component_labels, metric_vector, paired_counts,
                                      weighted_correlations)
 from src.analysis.manuscript_tables import make_tables
-from src.processing.assemble import complete_team, cutoff, performance, select_rating
+from src.processing.assemble import complete_team, cutoff, performance, scoreboard_rows, select_rating
 
 
 class HistoricalRatings(unittest.TestCase):
@@ -43,6 +45,21 @@ class HistoricalRatings(unittest.TestCase):
 
 
 class Ranking(unittest.TestCase):
+    def test_published_region_uses_category_field(self):
+        page = BeautifulSoup("""
+            <table><tr id="team:1"><td class="scorepl">1</td>
+            <td class="scoretn" title="Example University">
+            <a data-bs-target="#team-modal-1">Example University</a></td>
+            <td class="scorenc">10</td><td class="scorett">1000</td></tr></table>
+            <div id="team-modal-1"><table>
+            <tr><th>Name</th><td>Example University</td></tr>
+            <tr><th>Category</th><td>Asia East</td></tr>
+            </table></div>
+        """, "html.parser")
+        with patch("src.processing.assemble.html", return_value=page):
+            row, = scoreboard_rows(2022, "https://example.test/scoreboard")
+        self.assertEqual(row["region"], "Asia East")
+
     def test_direction_full_field_and_ties(self):
         self.assertEqual(performance(1, 11), 1)
         self.assertEqual(performance(11, 11), 0)

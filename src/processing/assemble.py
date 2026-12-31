@@ -139,7 +139,7 @@ def scoreboard_rows(edition, url):
             rank = integer(text(rank_cell))
             modal_link = school_cell.select_one("[data-bs-target]")
             modal = page.find(id=modal_link["data-bs-target"][1:]) if modal_link else None
-            region = text(modal.select_one("td")) if modal else ""
+            region = text(modal.select_one('tr:has(th:-soup-contains("Category")) td')) if modal else ""
             for label in school_cell.select(".category-best, .badge, .scoreaffil"):
                 label.decompose()
             logo = row.select_one(".scoreaf img[alt]")

@@ -17,7 +17,7 @@ One row in `data/processed/complete_cases.csv` is one team appearance with three
 
 ## Coverage and source metadata
 
-`data/metadata/coverage.csv` is one row per historical edition or the forthcoming 2026 edition. It includes the actual date, host, source URLs, counts from the ICPC API and CPHOF listing, number of ranked teams in the chosen result source, roster counts, verified identity and eligible rating counts, and complete-case coverage. A blank rank field means the full denominator was unresolved. A legacy winners list does not supply a denominator. `archive_sources.csv` and `historical_sources.csv` contain older source leads and counts of numeric rows recovered from legacy publishes.
+`data/metadata/coverage.csv` is one row per historical edition or the forthcoming 2026 edition. It includes the actual date, host, source URLs, counts from the ICPC API and CPHOF listing, number of ranked teams in the chosen result source, roster counts, verified identity and eligible rating counts, and complete-case coverage. A blank rank field means the full denominator was unresolved. A legacy winners list does not supply a denominator. `archive_sources.csv` and `historical_sources.csv` contain older source leads and counts of numeric rows recovered from archived results.
 
 The JSON object in `exclusions` classifies each ranked team once, in the following order. The private contestant audit retains more granular explanations.
 
@@ -39,4 +39,4 @@ The JSON object in `exclusions` classifies each ranked team once, in the followi
 
 `subgroups.csv` includes all teams and editions represented in each band, with separate counts for only those entering the within-edition macro-average. A band can include fewer than three teams in an edition and therefore contribute to the coverage count only. `disagreement.csv` counts opposite predicted orderings, diagnostic ties, and correct orders. `robustness.csv` contains leave-one-edition-out, recent-edition, and higher-coverage estimates. A blank estimate or interval means the statistic could not be supported.
 
-The standings audit columns count joined CPHOF ranks for comparison and discrepancies in rank, solved count and penalty. Scoreboard rank is retained in the analysis when its convention differs from the roster source. Numeric tied rank bands are represented by their first rank. The official-region selection table is limited to records with an explicit source region.
+The standings audit columns count joined CPHOF ranks for comparison and discrepancies in rank, solved count and penalty. Scoreboard rank is retained in the analysis when its convention differs from the roster source. Numeric tied rank bands are represented by their first rank. The official-region selection table uses the per-team Category field on the 2022 and 2023 finals scoreboards. Those scoreboards provide the qualification region for the entire ranked field.
