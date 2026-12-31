@@ -16,7 +16,7 @@ make reproduce PYTHON=.venv/bin/python
 
 ### Read the reproduced results
 
-Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) for the frozen analysis. [GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout and checks the regenerated CSV and LaTeX tables against their committed versions. It also regenerates both figures.
+Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) for the frozen analysis. [GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout and checks the regenerated CSV and LaTeX tables against their committed versions. It also regenerates both figures. The test suite independently checks the point estimates and both interval endpoints for Kendall’s tau-b, including the placement-weighted sensitivity analysis. That check uses the frozen public team matrix and the analysis seed.
 
 | Result | Where to check |
 | --- | --- |
