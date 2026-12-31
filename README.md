@@ -14,6 +14,21 @@ make reproduce PYTHON=.venv/bin/python
 
 `make data` verifies the frozen data checksums. `make analysis` regenerates the statistical CSVs. `make figures` regenerates vector and raster figures and the manuscript's LaTeX table fragments. `make test` runs the integrity and reproduction checks. These commands run offline after installing dependencies. The data dictionary documents denominators, missingness, and outputs.
 
+### Read the reproduced results
+
+Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) for the frozen analysis. [GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout and checks the regenerated CSV and LaTeX tables against their committed versions. It also regenerates both figures.
+
+| Result | Where to check |
+| --- | --- |
+| Complete-case count and edition coverage | Use the 2011–2025 rows of `data/metadata/coverage.csv`. Divide the sum of `complete_cases` by the sum of `ranked_teams`. |
+| Equal-edition rank agreement and paired interval | Use the `Macro` row of `results/tables/primary.csv`. The `Weighted` row weights by the number of included teams. |
+| Correct order when the predictions reverse | Use the `Overall` row of `results/tables/disagreement.csv` for the pooled shares. For the equal-edition mean-rule share, average `mean_fraction` over the 15 edition rows. |
+| Frequency of opposite predicted orders | Divide `opposite_predictions` in the `Overall` row by the sum of n × (n − 1) / 2 across editions, with n from the edition rows. |
+| Placement and geographic coverage | For placement and continent, select 2011–2025 in the corresponding `data/processed/selection_*.csv` file. In each group, divide included teams by the sum of included and excluded teams. Qualification regions use `selection_official_regions.csv` for 2022–2023. |
+| Rating bands and sensitivity checks | Use `results/tables/subgroups.csv` for rating bands under both grouping rules and `results/tables/robustness.csv` for edition restrictions and the probable-link check. |
+
+The [data dictionary](DATA_DICTIONARY.md) explains the fields and denominators. The published inputs permit a full rerun of the statistical analysis. Individual link decisions and raw rating histories require the source-acquisition workflow and are governed by the [data access and reuse terms](DATA_LICENSE.md).
+
 ## Rebuild the data from public sources
 
 ```sh
