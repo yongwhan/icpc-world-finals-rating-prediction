@@ -1,0 +1,1364 @@
+[
+  {
+    "url": "https://cphof.org/contest/icpc",
+    "resolved_url": "https://cphof.org/contest/icpc",
+    "retrieved_utc": "2026-12-30T22:51:06.707717+00:00",
+    "sha256": "5891e18a298c6b5f9b0fd81d12315b9306955ba389b0b8c645e3f0f50ac736f3"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/1999",
+    "resolved_url": "https://cphof.org/standings/icpc/1999",
+    "retrieved_utc": "2026-12-30T22:51:39.858852+00:00",
+    "sha256": "065da2f73170d7f4134485379c9d7d51c23fac02b3cf06a2b14ce602965ce29c"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2000",
+    "resolved_url": "https://cphof.org/standings/icpc/2000",
+    "retrieved_utc": "2026-12-30T22:51:38.782572+00:00",
+    "sha256": "7639d92bd0eb8c474895679460a5cd8ad4a904388d8d7f525649313eeae33f4d"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2001",
+    "resolved_url": "https://cphof.org/standings/icpc/2001",
+    "retrieved_utc": "2026-12-30T22:51:37.656012+00:00",
+    "sha256": "0ab2c0419ed5f6207c6c76f6ca6c2ed218f0ec5d670ae2d0bda5fb08e9a87722"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2002",
+    "resolved_url": "https://cphof.org/standings/icpc/2002",
+    "retrieved_utc": "2026-12-30T22:51:36.614942+00:00",
+    "sha256": "b3687ae1903de902b0f036e6a5886af205ef591c094786e66f61da55d3c7663b"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2003",
+    "resolved_url": "https://cphof.org/standings/icpc/2003",
+    "retrieved_utc": "2026-12-30T22:51:35.414036+00:00",
+    "sha256": "24e71f1511b5759112f6833a1c8f242a2b93a4a8a2af8fbb9d6375fc28cf9d92"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2004",
+    "resolved_url": "https://cphof.org/standings/icpc/2004",
+    "retrieved_utc": "2026-12-30T22:51:34.249198+00:00",
+    "sha256": "30bb5710feed5b0c78e76ad88f3026080cf29a364b0e8ee44b6a7351f10c9618"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2005",
+    "resolved_url": "https://cphof.org/standings/icpc/2005",
+    "retrieved_utc": "2026-12-30T22:51:32.953094+00:00",
+    "sha256": "7baac062520e70ccfb46fbdcbcc18da33afd65f71b944bcbef743b859c62903c"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2006",
+    "resolved_url": "https://cphof.org/standings/icpc/2006",
+    "retrieved_utc": "2026-12-30T22:51:31.821495+00:00",
+    "sha256": "d706d7e25d47d9cb9a3915041726c75863bb34128a0b4577a26f1f69914d79f1"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2007",
+    "resolved_url": "https://cphof.org/standings/icpc/2007",
+    "retrieved_utc": "2026-12-30T22:51:30.704776+00:00",
+    "sha256": "de778634afb05099e87796c086a9d8737b746fcaca4f3516fa87fdb84aaacc15"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2008",
+    "resolved_url": "https://cphof.org/standings/icpc/2008",
+    "retrieved_utc": "2026-12-30T22:51:29.453396+00:00",
+    "sha256": "23095d1c638e561bad1f63eb3634eb48e786a3b72bb40b68607ddfac4bbf2502"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2009",
+    "resolved_url": "https://cphof.org/standings/icpc/2009",
+    "retrieved_utc": "2026-12-30T22:51:28.181519+00:00",
+    "sha256": "50d91e80707d5c6dbe513afff07481f42a335f6bd3541cb9346659fa3113755f"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2010",
+    "resolved_url": "https://cphof.org/standings/icpc/2010",
+    "retrieved_utc": "2026-12-30T22:51:27.045486+00:00",
+    "sha256": "b97e618d3096c212fcf810d9e05a215c32d1c5f4c6f359475bae9de6d10c42bc"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2011",
+    "resolved_url": "https://cphof.org/standings/icpc/2011",
+    "retrieved_utc": "2026-12-30T22:51:25.899635+00:00",
+    "sha256": "eda8401c98dffbe713b65215f73709967e8b6265c75490701305cbb77efd409f"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2012",
+    "resolved_url": "https://cphof.org/standings/icpc/2012",
+    "retrieved_utc": "2026-12-30T22:51:24.531200+00:00",
+    "sha256": "e1810f34662e8e49d635869cb560c80ce40fbe8e9fa127854f743411d8b8c565"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2013",
+    "resolved_url": "https://cphof.org/standings/icpc/2013",
+    "retrieved_utc": "2026-12-30T22:51:23.130640+00:00",
+    "sha256": "567a0c8192508f92fb389f1417d5f5eb0d9b5c6b648553d29d8bfb71b675283e"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2014",
+    "resolved_url": "https://cphof.org/standings/icpc/2014",
+    "retrieved_utc": "2026-12-30T22:51:21.938063+00:00",
+    "sha256": "d2d5e394036a403eb8ac464571e01929f8bc75ce91aac49df4ae7955c5055ef1"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2015",
+    "resolved_url": "https://cphof.org/standings/icpc/2015",
+    "retrieved_utc": "2026-12-30T22:51:20.561688+00:00",
+    "sha256": "1923a640d5fc3afb8022e00d7f37eea68931e76ceffc3f1b4976f25cd8079a53"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2016",
+    "resolved_url": "https://cphof.org/standings/icpc/2016",
+    "retrieved_utc": "2026-12-30T22:51:19.157679+00:00",
+    "sha256": "3c6666bfd690c5273867152f0b8f1aa7d38f3b9b00e0c2aa286c452228e11b5d"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2017",
+    "resolved_url": "https://cphof.org/standings/icpc/2017",
+    "retrieved_utc": "2026-12-30T22:51:17.778045+00:00",
+    "sha256": "9dcbcf6e5d8b7ef65ff94160e927a86518b4a9a5c2e3a1608b6f2303cf7809e1"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2018",
+    "resolved_url": "https://cphof.org/standings/icpc/2018",
+    "retrieved_utc": "2026-12-30T22:51:16.400918+00:00",
+    "sha256": "8d35c92925ba28e5e64d8753c374b2c3f79d14ecd8480986f1db36f95cfb9a9e"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2019",
+    "resolved_url": "https://cphof.org/standings/icpc/2019",
+    "retrieved_utc": "2026-12-30T22:51:14.885614+00:00",
+    "sha256": "ac5e887a6e3bce453e741bf94a046e0dda31ced94999e161e449d1f56b9b891d"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2020",
+    "resolved_url": "https://cphof.org/standings/icpc/2020",
+    "retrieved_utc": "2026-12-30T22:51:13.730891+00:00",
+    "sha256": "fced5e30178cb4b7ed9c4bfbee125b4969b00f1438bad9563e6ed0db5758669d"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2021",
+    "resolved_url": "https://cphof.org/standings/icpc/2021",
+    "retrieved_utc": "2026-12-30T22:51:12.814836+00:00",
+    "sha256": "77f1bb39a641865e50163c30c2c079fe2ff2ccf5b46247afc80d38b0b1c30aaf"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2022",
+    "resolved_url": "https://cphof.org/standings/icpc/2022",
+    "retrieved_utc": "2026-12-30T22:51:11.548402+00:00",
+    "sha256": "43c6dbfea80afd3f5639d4dd7a5c8022bddb46dca36bca69ec7e5b3e077bd64d"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2023",
+    "resolved_url": "https://cphof.org/standings/icpc/2023",
+    "retrieved_utc": "2026-12-30T22:51:10.528822+00:00",
+    "sha256": "bd1cbc34c425d19f021060722cb17795e3c19657b3fa20f73f69acbdce090557"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2024",
+    "resolved_url": "https://cphof.org/standings/icpc/2024",
+    "retrieved_utc": "2026-12-30T22:51:09.464933+00:00",
+    "sha256": "36e8966487f794fabaa5b069c0ae568523f7764ec2516483c95d8cde876f907e"
+  },
+  {
+    "url": "https://cphof.org/standings/icpc/2025",
+    "resolved_url": "https://cphof.org/standings/icpc/2025",
+    "retrieved_utc": "2026-12-30T22:51:07.813208+00:00",
+    "sha256": "1c8727dd936332057b7a3affa3021034fa5dd1205a56537492f2d0f7795a6a3c"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1977.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1977.html",
+    "retrieved_utc": "2026-12-30T22:57:53.105073+00:00",
+    "sha256": "0577f90a6e208bb00344cea2dcecc791a8595a103eb0fea1c3e762106356597f"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1978.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1978.html",
+    "retrieved_utc": "2026-12-30T22:57:53.745980+00:00",
+    "sha256": "595e06d0f76d4931888fad9cbf8b2657bf9ab3f95dd6e9b171fd13ddf63d1b51"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1979.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1979.html",
+    "retrieved_utc": "2026-12-30T22:57:54.372259+00:00",
+    "sha256": "9aa06c5b88337fcdc4336793a2579b2b4b8e554c4526371bd5c778553864823b"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1980.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1980.html",
+    "retrieved_utc": "2026-12-30T22:57:55.030778+00:00",
+    "sha256": "8d2343566bf4db2b99dd9e8b713a855432f9cdfd74bfd5f6fcbdf6d184dbe334"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1981.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1981.html",
+    "retrieved_utc": "2026-12-30T22:57:55.649873+00:00",
+    "sha256": "324b886623c4c60a426909244ccf7101e98238efd9d2c9cbaff2e54e0a772485"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1982.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1982.html",
+    "retrieved_utc": "2026-12-30T22:57:56.255073+00:00",
+    "sha256": "5a837d44b29d758569ad9508a7dee9cea12a285116d44dbbd167888d44fa2944"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1983.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1983.html",
+    "retrieved_utc": "2026-12-30T22:57:56.874921+00:00",
+    "sha256": "d0bc1239806098e9701bf39b2a61debf661be19da4af177faf35d786598d313f"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1984.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1984.html",
+    "retrieved_utc": "2026-12-30T22:57:57.533235+00:00",
+    "sha256": "913c71202552d134afe08dc22867e120fdd8362f9aee883e882db0cca4820274"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1985.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1985.html",
+    "retrieved_utc": "2026-12-30T22:57:58.160471+00:00",
+    "sha256": "147b04747a62230fd5bc226b52798b9e159d4c9fc60fe329c0dfb73777ea598f"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1986.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1986.html",
+    "retrieved_utc": "2026-12-30T22:57:58.749053+00:00",
+    "sha256": "dab397dbea2359189055a1d7b0e29f55cd350cffd641460bdd29f829c214500d"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1987.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1987.html",
+    "retrieved_utc": "2026-12-30T22:57:59.368350+00:00",
+    "sha256": "88445564bf3306050bb5416eeab118ecab809b5b00c6ef616d4dd41006906202"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1988.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1988.html",
+    "retrieved_utc": "2026-12-30T22:57:59.980039+00:00",
+    "sha256": "7ae172c558d586910aafa8b7a7f6fa83f68f9d9aeb76b8af12fc09594b12234c"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1989.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1989.html",
+    "retrieved_utc": "2026-12-30T22:58:00.677202+00:00",
+    "sha256": "ef8e38e2f6369611a33660fec51c9f6daeaee8a515ef3c14f76e160520f826e2"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1990.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1990.html",
+    "retrieved_utc": "2026-12-30T22:58:01.348175+00:00",
+    "sha256": "ded152c09c477b2cbc1ae15e64b6a6be492bd588c1822a84090dce63175feccf"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1991.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1991.html",
+    "retrieved_utc": "2026-12-30T22:58:01.937121+00:00",
+    "sha256": "613af3681707b56e6b10b423d41fae54ada67903f29d65373e465f084e807570"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1992.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1992.html",
+    "retrieved_utc": "2026-12-30T22:58:02.596209+00:00",
+    "sha256": "4fdcd578180ef6be28df3ea4f9343a279655867f2d267ba9b6ee81c70126cd6e"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1993.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1993.html",
+    "retrieved_utc": "2026-12-30T22:58:03.221316+00:00",
+    "sha256": "d96ad9467fc1b4d9d443e78fb3c2d773dc68358d343cdd1e9a974261e5aa4071"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1994.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1994.html",
+    "retrieved_utc": "2026-12-30T22:58:03.862823+00:00",
+    "sha256": "8ba51f8f12d4bf17b2213c7ffb45815d0ec719a5633dfb8ddbc5da2180916a22"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1995.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1995.html",
+    "retrieved_utc": "2026-12-30T22:58:04.499914+00:00",
+    "sha256": "91cf3d1ec94cd43934a74fc6fa05ac445c63647727785cf7fc16d141a0d8b459"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1996.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1996.html",
+    "retrieved_utc": "2026-12-30T22:58:05.129417+00:00",
+    "sha256": "367ed95f5c42bd9b8d9de2c142e16dad8f71bfbe44786cb28e57f8cf8099c8b7"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1997.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1997.html",
+    "retrieved_utc": "2026-12-30T22:58:05.761432+00:00",
+    "sha256": "4ae7cbf232c2f5d4011c6715dd9e823a1be0dfe1df064d7b7b5052c0990c9703"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1998.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1998.html",
+    "retrieved_utc": "2026-12-30T22:58:06.346637+00:00",
+    "sha256": "8a629672842c7da7ed7aed852e10adfaa15ed735a718a4da646a221a2263be69"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-1999.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-1999.html",
+    "retrieved_utc": "2026-12-30T22:58:07.000116+00:00",
+    "sha256": "5b27eaa9c016d5ba1806e191b2e01eb78e5087ac4fbbedbb33ee2d925d6ac254"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2000.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2000.html",
+    "retrieved_utc": "2026-12-30T22:58:07.643104+00:00",
+    "sha256": "46658b90218d625befb4532abb6e4398c56cb64425080d58afd70e1c748517b4"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2001.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2001.html",
+    "retrieved_utc": "2026-12-30T22:58:08.314539+00:00",
+    "sha256": "603903fff88e0b4f9a609de920d66370f00c86342b3769293d9507fbf6d70907"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2002.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2002.html",
+    "retrieved_utc": "2026-12-30T22:58:08.941102+00:00",
+    "sha256": "a3a52249956f700b2e43c5aa784a264f68675cf64158eac1bd5c9ec815058824"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2003.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2003.html",
+    "retrieved_utc": "2026-12-30T22:58:09.574926+00:00",
+    "sha256": "b21c190ee275d7831af5d623436cfdbf61cb565bc588e3871cc8dd6159bf5c8f"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2004.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2004.html",
+    "retrieved_utc": "2026-12-30T22:58:10.233317+00:00",
+    "sha256": "62f7aa53de4ba18c49702327a596d894f444382d6c620fed841f2f1ab63aaf1e"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2005.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2005.html",
+    "retrieved_utc": "2026-12-30T22:58:10.862977+00:00",
+    "sha256": "ab0168f55602b2f1246f0defd3619e0c3cc3a61007754f4bcab03b52db3a16aa"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2006.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2006.html",
+    "retrieved_utc": "2026-12-30T22:58:11.523121+00:00",
+    "sha256": "bd799ab52ce5d7e6476a3d1d4954ab146df890f897acfe3e082491facae42f20"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2007.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2007.html",
+    "retrieved_utc": "2026-12-30T22:58:12.151150+00:00",
+    "sha256": "7ba229040ae6e14c354d8c15bbbaaf3b0a8a90ee809cbb78628bc37b8168383d"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2008.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2008.html",
+    "retrieved_utc": "2026-12-30T22:58:12.807819+00:00",
+    "sha256": "16b9aef024e3986c4d78ce041dde8fac2af8210369b606fe95cb6ffa3ae52454"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2009.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2009.html",
+    "retrieved_utc": "2026-12-30T22:58:13.441429+00:00",
+    "sha256": "234fb41336bb8036c01dbb21831e8c8fa314fb28d0000ab7ac997f68eabccae6"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2010.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2010.html",
+    "retrieved_utc": "2026-12-30T22:58:14.093119+00:00",
+    "sha256": "64e4175b2fe348c245cc06ff3b0446c3956aa74e307dea55ccff5aaf6f227eb6"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2011.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2011.html",
+    "retrieved_utc": "2026-12-30T22:58:14.679589+00:00",
+    "sha256": "1c7b8c9c6db6b07640a9da47ebe054fd91b4d32cd74552e5ee979be9fd9d5986"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2012.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2012.html",
+    "retrieved_utc": "2026-12-30T22:58:15.329102+00:00",
+    "sha256": "5fad18c2911477ca3120daa6da50681141f7f0003e1c267681be06aeb5a92822"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2013.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2013.html",
+    "retrieved_utc": "2026-12-30T22:58:15.968628+00:00",
+    "sha256": "41aa2b27c43c5795b0db77e48a131bf19402ccb3ea650e518fac94b88fe2e3d5"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2014.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2014.html",
+    "retrieved_utc": "2026-12-30T22:58:16.621101+00:00",
+    "sha256": "7ad6002826a91af1932ac441a325c23627a16ac0e3fc54c8a97612e112bf2014"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2015.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2015.html",
+    "retrieved_utc": "2026-12-30T22:58:17.270351+00:00",
+    "sha256": "e9d6996759c939ce556bc1e21b95e6f71f2a2f89b89b789a3cf54aadd5e130cb"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2016.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2016.html",
+    "retrieved_utc": "2026-12-30T22:58:17.903044+00:00",
+    "sha256": "530b51e0c30077fd7068c6fa53f10450508867ec26aef1de61301054ec0440db"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2017.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2017.html",
+    "retrieved_utc": "2026-12-30T22:58:18.541478+00:00",
+    "sha256": "680d736960dbd2baf1f688f6c1db9f6d951395da299ee248ecc950507f3141ee"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2018.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2018.html",
+    "retrieved_utc": "2026-12-30T22:58:19.131338+00:00",
+    "sha256": "4353244cb1a7978b2e07ea2b9c3491cecdb4a86171228c776416e2791e074571"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2019.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2019.html",
+    "retrieved_utc": "2026-12-30T22:58:19.779129+00:00",
+    "sha256": "9d7d7eddd763ff0fa82eaf6a10e8aef45e95b17c202ac7638b6ba7ffb799fb32"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2020.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2020.html",
+    "retrieved_utc": "2026-12-30T22:58:20.374495+00:00",
+    "sha256": "2aab1ccec40e74f1750aea3fff286d379ab293abf7a70a3872affe97582b5c85"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2021.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2021.html",
+    "retrieved_utc": "2026-12-30T22:58:21.013993+00:00",
+    "sha256": "73e296403032876063854783864b3e6b637397320be20bff85fc860de773ccbc"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2022.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2022.html",
+    "retrieved_utc": "2026-12-30T22:58:21.613397+00:00",
+    "sha256": "7d6133ea91a981a2b141bb6370537d6e76cdcfef9d1902a4a91c6be20b5ca0d4"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2023.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2023.html",
+    "retrieved_utc": "2026-12-30T22:58:22.238841+00:00",
+    "sha256": "59a7f2db40d2e73fd695ebe206ccb898464a2b2ab54ca2664bc8c6bb968bd3a6"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2024.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2024.html",
+    "retrieved_utc": "2026-12-30T22:58:22.876578+00:00",
+    "sha256": "315c7b48f9f746e754db94c4a0da99a3247259bdd1b2ec5f0e3f85e5b67b01fe"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2025.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2025.html",
+    "retrieved_utc": "2026-12-30T22:58:23.512465+00:00",
+    "sha256": "5bca51b7d1071976b2a27c6bf06a8eee965f270dffd2d04513058f65514d1974"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/contest/wf-2026.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/contest/wf-2026.html",
+    "retrieved_utc": "2026-12-30T22:58:24.172191+00:00",
+    "sha256": "dc969b3662cbcd280cb168544ba1696b0493832240a47f2a27deeb81ed1ec66c"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/season/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/season/index.html",
+    "retrieved_utc": "2026-12-30T22:53:31.786944+00:00",
+    "sha256": "5a8e515b57538f281afa14eec2c47e580e0ebc02949acdaf490fdb86659d0c8b"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/2471c76e4d15/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/2471c76e4d15/index.html",
+    "retrieved_utc": "2026-12-30T23:08:26.467664+00:00",
+    "sha256": "06f0984d10e3a63116c8ed22ac4bb823097cc118379c5bd6e1b8819be803f92c"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/2c848e19f9dd/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/2c848e19f9dd/index.html",
+    "retrieved_utc": "2026-12-30T23:08:23.655489+00:00",
+    "sha256": "a3993eb2dde8d0f2946e93c5aa125008c1e748cc1c501b26f8865f9c3e6f0b57"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/3167b00179c3/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/3167b00179c3/index.html",
+    "retrieved_utc": "2026-12-30T23:08:21.909523+00:00",
+    "sha256": "f6996fc565790d064b8ed78e032d94c75397b28ffb0cf2e39749c2c8181438e4"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/3a6a157cc155/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/3a6a157cc155/index.html",
+    "retrieved_utc": "2026-12-30T23:08:22.509201+00:00",
+    "sha256": "c51d14a5e73c47979eed7b376b1a2326f167023d25a479408fdf9203c576db47"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/4d2d23fdb116/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/4d2d23fdb116/index.html",
+    "retrieved_utc": "2026-12-30T23:08:24.793062+00:00",
+    "sha256": "402ee3d15fdcce14ce0548e6e66eb840b245c8c42060a864635a47dd39388056"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/61e5c6bb625e/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/61e5c6bb625e/index.html",
+    "retrieved_utc": "2026-12-30T23:08:23.058558+00:00",
+    "sha256": "1e34523cd1acec77ce86e698e58db20590b18c35d357024388455f5f7d01c10e"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/6f5d18c7c6ff/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/6f5d18c7c6ff/index.html",
+    "retrieved_utc": "2026-12-30T23:08:25.926139+00:00",
+    "sha256": "00986caf9f5ffd1462d0042822a8492cd5e6dadd2c76645bd071399f88373e0c"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/7325fc1d9180/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/7325fc1d9180/index.html",
+    "retrieved_utc": "2026-12-30T23:08:21.275314+00:00",
+    "sha256": "c20fc5144638529a0486469d37cd0434120b8c004d5c2d62da32387b0efc5ac3"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/854f371facfb/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/854f371facfb/index.html",
+    "retrieved_utc": "2026-12-30T23:14:22.439018+00:00",
+    "sha256": "fabaf9930635fa2acfcebf14bb9ab13f0b171962a7e426a4949298291235f241"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/c3043852e842/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/c3043852e842/index.html",
+    "retrieved_utc": "2026-12-30T22:59:03.594527+00:00",
+    "sha256": "f29c20b4106259119dcceb0f923ef062444d434bfed4d008481e3497a8d34543"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/e2ba8e8d7bc3/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/e2ba8e8d7bc3/index.html",
+    "retrieved_utc": "2026-12-30T23:14:17.697334+00:00",
+    "sha256": "a865b52352c1f3f5d6ec8d9c5c6dbf808767122b0c4a971a9ec87f018a3af76d"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/ed0ca6feaccc/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/ed0ca6feaccc/index.html",
+    "retrieved_utc": "2026-12-30T23:08:24.242728+00:00",
+    "sha256": "0f5ae67347a4b36dc27271979cfabcd0f1d0b770533bfe0f78991343bd1a6d02"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/f08b19ea15bc/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/f08b19ea15bc/index.html",
+    "retrieved_utc": "2026-12-30T23:14:20.100473+00:00",
+    "sha256": "3a97bc75b6737d4e935929a49fdf3d9bbbabd5f68a289d645712806e041269de"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/f5c0e5cd3389/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/f5c0e5cd3389/index.html",
+    "retrieved_utc": "2026-12-30T23:14:21.297753+00:00",
+    "sha256": "d72cc3ebdbf642c8fae8bcc1eac39fcd7d7453c0323ea6737bec739735950b7f"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/fb8cfdec32c6/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/fb8cfdec32c6/index.html",
+    "retrieved_utc": "2026-12-30T23:14:18.904653+00:00",
+    "sha256": "2a6dbe101ed1ae68e18cd58b0a5305229b5eda5a8a4260bef6293781dbe7d61d"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/contests/source/fc32a7984f7e/index.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/contests/source/fc32a7984f7e/index.html",
+    "retrieved_utc": "2026-12-30T23:08:25.334354+00:00",
+    "sha256": "8548eb3795cf43b0e58f58eff392cb69af45711268c70530c77e42a329515c97"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay-10/a/wf/wf-2011/scoreboard/2026-09-01-wayback-03515248/page.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay-10/a/wf/wf-2011/scoreboard/2026-09-01-wayback-03515248/page.html",
+    "retrieved_utc": "2026-12-30T23:14:18.304629+00:00",
+    "sha256": "e86462196f60750e5eb1da0ad7c8bf9964eb633ec012a6f889eb0ed0c32ec948"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay-10/a/wf/wf-2011/scoreboard/2026-09-01-wayback-258e8a58/page.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay-10/a/wf/wf-2011/scoreboard/2026-09-01-wayback-258e8a58/page.html",
+    "retrieved_utc": "2026-12-30T23:14:19.498935+00:00",
+    "sha256": "1143d8698e0593c4f02f4899f484c95411d22ddb2bdfad8263a1a1c5e4e1866a"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay-10/a/wf/wf-2017/scoreboard/2026-09-01-wayback-5fe95496/page.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay-10/a/wf/wf-2017/scoreboard/2026-09-01-wayback-5fe95496/page.html",
+    "retrieved_utc": "2026-12-30T23:00:01.083190+00:00",
+    "sha256": "803dd46167b8e982e9a30aa2506d9c7b24ba09c9ffb8ba2df26e5d7cd4aa2a3a"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1977/rankings/20110102-wayback-ada91083/EarlyYears.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1977/rankings/20110102-wayback-ada91083/EarlyYears.html",
+    "retrieved_utc": "2026-12-30T23:09:54.870950+00:00",
+    "sha256": "4784ab0a714ef1e2faff47609ed0d86eecff7fb5a1ec0e67576562c9a62a8c61"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1990/rankings/20020326-wayback-b0b298f4/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1990/rankings/20020326-wayback-b0b298f4/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:55.585046+00:00",
+    "sha256": "88169fb0877ba474b43e75cf867205fe5e6d19718308d64dcfc48257d5db06c4"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1991/standings/2026-09-01-wayback-2bd1c7a3/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1991/standings/2026-09-01-wayback-2bd1c7a3/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:56.321073+00:00",
+    "sha256": "3cb1373bc6a7afabe88df06773eee4223fa6fbfdb60cbdb4a3594de3343abe74"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1992/rankings/2026-09-01-wayback-8f977a07/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1992/rankings/2026-09-01-wayback-8f977a07/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:57.006914+00:00",
+    "sha256": "4e04e4d468ce834083265ca5af6be20d6b25288f4ab2211367d09b8f7b9ee953"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1992/scoreboard/20261123-live-1313c4f3/page.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1992/scoreboard/20261123-live-1313c4f3/page.html",
+    "retrieved_utc": "2026-12-30T23:14:20.706947+00:00",
+    "sha256": "ac8320e391ecd75e5f186465b110938de031ac01793d2b741d0605733fd50201"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1993/rankings/2026-09-01-wayback-f26980a8/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1993/rankings/2026-09-01-wayback-f26980a8/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:57.709772+00:00",
+    "sha256": "3a9005428d836de4cf31629cf0361932bdba03ae9d7a0fc7db53981dcd8f3145"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1994/rankings/2026-09-01-wayback-c1273a12/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1994/rankings/2026-09-01-wayback-c1273a12/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:58.415778+00:00",
+    "sha256": "881806069a5ebeb8c95ad63041caa17eb5d00fdf7c4f89f55b262a87a5e1fe34"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1994/standings/2026-09-01-live-f8f45919/1994.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1994/standings/2026-09-01-live-f8f45919/1994.html",
+    "retrieved_utc": "2026-12-30T23:14:21.841336+00:00",
+    "sha256": "e8d0cc8ff8c0e85b63fd0afbfdc9607b50ebe5bfce517a606d79dcf4ec08855c"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1995/standings/2026-09-01-wayback-b4ef6720/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1995/standings/2026-09-01-wayback-b4ef6720/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:59.131749+00:00",
+    "sha256": "d69fd235277da8423aebcdcdef5a8a85e2478bc38455e192d12f36c6c5c6c0f1"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1996/standings/2026-09-01-wayback-e04c3282/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1996/standings/2026-09-01-wayback-e04c3282/Standings.html",
+    "retrieved_utc": "2026-12-30T23:09:59.842479+00:00",
+    "sha256": "f863f82c7ab76b93f493141fc6affb751b20e306d1da85dc08962d07b94823b4"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1997/standings/2026-09-01-wayback-aad563cb/Standings.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1997/standings/2026-09-01-wayback-aad563cb/Standings.html",
+    "retrieved_utc": "2026-12-30T23:10:00.504862+00:00",
+    "sha256": "22e5f0f764c3cdba4c401b3974b22f54fbe02bd43fa7cfa50dd955d9cf07f79d"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1998/standings/2026-09-01-wayback-cb2b346b/Standings.htm",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-1998/standings/2026-09-01-wayback-cb2b346b/Standings.htm",
+    "retrieved_utc": "2026-12-30T23:10:01.219581+00:00",
+    "sha256": "df46282f09e0f630a3eff22bafc46207f89384f29504f669dffbdfcf99b32a8e"
+  },
+  {
+    "url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-2006/standings/20060415-wayback-d726c052/Standings2006.html",
+    "resolved_url": "https://icpc-contest-archive.github.io/replay/a/wf/wf-2006/standings/20060415-wayback-d726c052/Standings2006.html",
+    "retrieved_utc": "2026-12-30T23:14:23.063763+00:00",
+    "sha256": "e189d9edb53415927f5ca2cbea0d0a683fe93607f698afba1fca8f56c11ae96d"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1977",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1977",
+    "retrieved_utc": "2026-12-30T22:54:42.510389+00:00",
+    "sha256": "488ef2f7f175827ce05002e8ee208dcd0ab4717e7da03549155bfad1936e8d64"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1978",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1978",
+    "retrieved_utc": "2026-12-30T22:54:41.090644+00:00",
+    "sha256": "1e64dd3ae4b3c9a897a1162f296a3f837a37fb62125b6fc93b8f7a8c0ecb2d34"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1979",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1979",
+    "retrieved_utc": "2026-12-30T22:54:39.691174+00:00",
+    "sha256": "0d0d30a8627e202971d1628bff337d7f7dd560ad117da0617c85bb5c85d580d2"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1980",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1980",
+    "retrieved_utc": "2026-12-30T22:54:38.303169+00:00",
+    "sha256": "c5ee94c1e4068998101db589e331321a7ace5e61d516d86f8b03917d9e313f78"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1981",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1981",
+    "retrieved_utc": "2026-12-30T22:54:36.896838+00:00",
+    "sha256": "3d58510a65023995fffe50e5c27390125f6dca908b9354a2418fdc780086a23e"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1982",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1982",
+    "retrieved_utc": "2026-12-30T22:54:35.491288+00:00",
+    "sha256": "ff202d32d69264420ef3b1fb297c1ef721803efa34542b44027ce2325b8f2c72"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1983",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1983",
+    "retrieved_utc": "2026-12-30T22:54:34.086670+00:00",
+    "sha256": "7eea865782e86e33843a1c1cd6b2a5b6d09cc9846255e419f87db7ae0d326afb"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1984",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1984",
+    "retrieved_utc": "2026-12-30T22:54:32.668317+00:00",
+    "sha256": "32cb7cb91d1521146453937ee5358f7ff0331abf8c119dc8544dd399982c1b95"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1985",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1985",
+    "retrieved_utc": "2026-12-30T22:54:31.260934+00:00",
+    "sha256": "48239249ed5f5fe5017e9247cfb420ddfb0e2368d2e0f6131816a6068def5335"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1986",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1986",
+    "retrieved_utc": "2026-12-30T22:54:29.834677+00:00",
+    "sha256": "864a09c0b3001d67f6e2770a5dab1d746337ea0e10e17dba73454fc213268b36"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1987",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1987",
+    "retrieved_utc": "2026-12-30T22:54:28.420747+00:00",
+    "sha256": "88af9741d5cb338d9485a8ad8eaff6bba31ba3c5369e21ac7d003c93fbeaadac"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1988",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1988",
+    "retrieved_utc": "2026-12-30T22:54:27.010063+00:00",
+    "sha256": "37087fac147b0a97bc9f84d38142826e7f669d23e437d5947712f1297a502a72"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1989",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1989",
+    "retrieved_utc": "2026-12-30T22:54:25.588876+00:00",
+    "sha256": "3fdd042e2e9c2bd54c33317646b6ec50227ae4f57ea8e487f4a57314e4bbb8c4"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1990",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1990",
+    "retrieved_utc": "2026-12-30T22:54:24.149095+00:00",
+    "sha256": "e2634b11a04a0478596b7d0b9e94a344f10218c17aa30864d02ac28766245f93"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1991",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1991",
+    "retrieved_utc": "2026-12-30T22:54:22.741627+00:00",
+    "sha256": "78326873728cbc858e2096df5ce7d9eae36452e384d801245c222c84dbea592b"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1992",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1992",
+    "retrieved_utc": "2026-12-30T22:54:21.321706+00:00",
+    "sha256": "b93defc5b64632ba951aed4374513efce3d816d0a6f521dfe962c54c9a66a5fe"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1993",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1993",
+    "retrieved_utc": "2026-12-30T22:54:19.916144+00:00",
+    "sha256": "fb09a500835f70ba403f010f9e0c9bb7423ec8a8d65a12f58c47ee9c2d9e5895"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1994",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1994",
+    "retrieved_utc": "2026-12-30T22:54:18.527824+00:00",
+    "sha256": "7e974a9ebbc5499681ad85f85c1b44bfbf07ae9b218b1e810f038527a9d81d1b"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1995",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1995",
+    "retrieved_utc": "2026-12-30T22:54:17.146945+00:00",
+    "sha256": "6794134f38ee3eb8c8962bd7a5edce0e6b069c3e97ac915b2773f43327ddece0"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1996",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1996",
+    "retrieved_utc": "2026-12-30T22:54:15.728700+00:00",
+    "sha256": "e00a68fa86d5b9459b3daaa3870e50416d66f2cd9abe45a1213cbd872a25bebf"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1997",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1997",
+    "retrieved_utc": "2026-12-30T22:54:14.313159+00:00",
+    "sha256": "08e5cdcc23dacf43d8203591210f728666f3c580ba4597e6e114f3f136838742"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1998",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1998",
+    "retrieved_utc": "2026-12-30T22:54:12.879436+00:00",
+    "sha256": "a24c431bc3c8fa6f0c0b1f45d7d572f02a0eb44db5af7b693da02ff8e227edef"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-1999",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-1999",
+    "retrieved_utc": "2026-12-30T22:54:11.463608+00:00",
+    "sha256": "870aefcd55c8c2712716f1ee339bdcffdef18411f1e564fcb9ec97b2bafdcbe1"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2000",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2000",
+    "retrieved_utc": "2026-12-30T22:54:10.040730+00:00",
+    "sha256": "53152484cc0a0523cabbc7843183a91c2f24a59388aa8ef09a2e2a30b92740c8"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2001",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2001",
+    "retrieved_utc": "2026-12-30T22:54:08.572575+00:00",
+    "sha256": "a26b292ab710b016eecec88230a0967a99f815a99839fb06383f16668f12f87d"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2002",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2002",
+    "retrieved_utc": "2026-12-30T22:54:07.136551+00:00",
+    "sha256": "cf6342ccfb6092570e9589cebb998adde60438a92398e0b98ff78e7528e7b296"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2003",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2003",
+    "retrieved_utc": "2026-12-30T22:54:05.720791+00:00",
+    "sha256": "9472e8df145fd89b33962fa5569e3055adc09a627a94e00f8be623f06c5c20c8"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2004",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2004",
+    "retrieved_utc": "2026-12-30T22:54:04.299612+00:00",
+    "sha256": "34fdb9a8ef57e6b96d486832eb422c329083a12eb98824906e275dbc8374c884"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2005",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2005",
+    "retrieved_utc": "2026-12-30T22:54:02.886430+00:00",
+    "sha256": "ebf877ab6068525a33bd27fdd991b6a084a4c1887055122c76664fcc1dd0731b"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2006",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2006",
+    "retrieved_utc": "2026-12-30T22:54:01.429942+00:00",
+    "sha256": "24dbcbdee6485083e2ae58a5b639f43f59ff7f8a28cf48f86d8d52c6b69238af"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2007",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2007",
+    "retrieved_utc": "2026-12-30T22:53:59.959532+00:00",
+    "sha256": "1cfde9788497802ec353c3a49df96c30ad9c165cf423128991c01d52e1d3406e"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2008",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2008",
+    "retrieved_utc": "2026-12-30T22:53:58.537093+00:00",
+    "sha256": "29a5f4fa1b409a6cd76bfb468a5b6a69e3f15529c59ac1f219d7459df2564f1a"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2009",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2009",
+    "retrieved_utc": "2026-12-30T22:53:57.087361+00:00",
+    "sha256": "069adfe30cc6a948106c6af3507c90d82637520adda0790f1cf9eda63c904887"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2010",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2010",
+    "retrieved_utc": "2026-12-30T22:53:55.672065+00:00",
+    "sha256": "2a607907455e6571f376408fbe97c3c873cf01dfeb118641650f8664daab2f05"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2011",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2011",
+    "retrieved_utc": "2026-12-30T22:53:54.228602+00:00",
+    "sha256": "7b335d0e687b9d75a920ff2f5ad20d2529e26507781fa64674b68d119ece1854"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2012",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2012",
+    "retrieved_utc": "2026-12-30T22:53:52.788330+00:00",
+    "sha256": "9ec5cd6e213e12427c70c3e3c65f60d7c818f39efe0cb1e023efa1e708114571"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2013",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2013",
+    "retrieved_utc": "2026-12-30T22:53:51.345314+00:00",
+    "sha256": "c0eafc0bc3560e8a2a25c5a1fdaf931860e54c056107cf049fe01534c669aa3e"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2014",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2014",
+    "retrieved_utc": "2026-12-30T22:53:49.916790+00:00",
+    "sha256": "83c92408696da8569ae84559ad6a0a293b5e565e67b13999b1592d5d3d1f6c3c"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2015",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2015",
+    "retrieved_utc": "2026-12-30T22:53:48.471663+00:00",
+    "sha256": "a130755d144d5ff5fc45a14ac4dcebe31471af0c08c2acd91a147f69fb60bcc0"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2016",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2016",
+    "retrieved_utc": "2026-12-30T22:53:47.042566+00:00",
+    "sha256": "8ef8936d4af95d9efd878b3ff3f9f3b9c4997cba7e83f6c1738540dd4fb02070"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2017",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2017",
+    "retrieved_utc": "2026-12-30T22:53:45.609528+00:00",
+    "sha256": "43ddc258cdd5815fa3219366daf72a2283c64e02f8dda705811b086ec07be55a"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2018",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2018",
+    "retrieved_utc": "2026-12-30T22:53:44.169830+00:00",
+    "sha256": "dc2724e37952bf087dffc88ce67decfa848c1bedd64a5802b9b7bcd946fcf003"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2019",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2019",
+    "retrieved_utc": "2026-12-30T22:53:42.693312+00:00",
+    "sha256": "ceefa0a254c48b6d327213e40361464cb481208560021cc0590864f107ee6e51"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2020",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2020",
+    "retrieved_utc": "2026-12-30T22:53:41.253588+00:00",
+    "sha256": "dc74aefac313beaeb74797cf13e6776b015e66567c4ec41e23d1f520c6e0a949"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2021",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2021",
+    "retrieved_utc": "2026-12-30T22:53:39.804495+00:00",
+    "sha256": "e037ead9744ec9bbb81ad8afc6f856fb82b487a18f8b1e86573320bd06d6687c"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2022",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2022",
+    "retrieved_utc": "2026-12-30T22:53:38.353727+00:00",
+    "sha256": "7f867efc97a2c619c87aed1b087f9440d46c0aa6e441914c29ddf1b29d59a661"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2023",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2023",
+    "retrieved_utc": "2026-12-30T22:53:36.916236+00:00",
+    "sha256": "108818872812bcfe1f58cbc9c245c1db628492217323e4a712c851af410f90cf"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2024",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2024",
+    "retrieved_utc": "2026-12-30T22:53:35.473495+00:00",
+    "sha256": "4384082b0bc2af5238b268c50ca2edcc202757e32ca7a63f3e854b28cb4c7966"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2025",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2025",
+    "retrieved_utc": "2026-12-30T22:53:34.021622+00:00",
+    "sha256": "494fbea4384103e10274d4af8a5e3725af86be8e5a38e29cb5e53519ef412b83"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/World-Finals-2026",
+    "resolved_url": "https://icpc.global/api/contest/public/World-Finals-2026",
+    "retrieved_utc": "2026-12-30T22:53:32.588297+00:00",
+    "sha256": "38ef96b239ac5a4fb4f585f9501211ce65640dbba82013d25185ec64a47c316a"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1037?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1037?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:09.294411+00:00",
+    "sha256": "fe98c2d16d35f9e399454de5d425ffe0ad921b179b140cadba175b8db971f104"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1068?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1068?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:03.586989+00:00",
+    "sha256": "ff8c56dc5b8d384c307b86cf8ddcd3a1a7dae2089e667bc8988e3134842caaa3"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1085?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1085?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:06.426101+00:00",
+    "sha256": "e37b48b2eba4956ed45f26ebadbca2e9cc09787e3ac0177ecbef41fed6c40a48"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1092?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1092?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:02.154646+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1098?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1098?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:12.169365+00:00",
+    "sha256": "dcd39bef13ec7b71f78d3ca86e2c1fb7e34df7f648565fc2a0137b5b894ab59c"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1161?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1161?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:00.695501+00:00",
+    "sha256": "5278d32e6c9367a499b206dd4efc5ece32ed819ca4af8d142d021d6246ce1020"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1222?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1222?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:10.756919+00:00",
+    "sha256": "9d28a98f185fcfa986e4be16e5a4ee546322372ebcd29837535557a5396e55ec"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1262?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1262?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:05.002246+00:00",
+    "sha256": "291f49f46b7aae796545a72c7411f67d534c736be7fc4b81d68c04eb281a0d77"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1299?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1299?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:52.077813+00:00",
+    "sha256": "b2511019bfbe4aee93f838e47a10cf7d3a94b68c3ed08c810747f59a1ae34a5c"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1811?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1811?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:50.636563+00:00",
+    "sha256": "9499cc394038d8e550208a21c61534be9359d83a4432da1718f09ca34e68a310"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/1?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/1?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:57.809214+00:00",
+    "sha256": "9137f68a75d11d98517fe03788cdb6971909d93fc34ba88ce01fd13369768368"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/2409?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/2409?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:49.181839+00:00",
+    "sha256": "b29e1f3c389a36efe37240e93ccae42bb021451d49950d07ad35e0259cc06573"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/2745?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/2745?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:47.746942+00:00",
+    "sha256": "a8703dea29d303dac0d714fc5b90ae1f9aaf9af24541d2edbef146660dede2fa"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/3007?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/3007?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:46.315142+00:00",
+    "sha256": "43d211fdf06f049e22f5466996413d9a960c4d5fad59fd9a6026a33824665603"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/3241?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/3241?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:44.878798+00:00",
+    "sha256": "5965436f89f4f4de947e5104168d23d784622887ad02064ec108b11fa0ebea95"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/3512?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/3512?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:43.429489+00:00",
+    "sha256": "ba91f9d55c33441b2274441b794f34c57fc2fb06c550e75be739516208749344"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/3980?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/3980?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:41.969940+00:00",
+    "sha256": "d461f6e98924bf417d26c55b8e7c903cd32e83c965263451297e8d02812bd486"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/4298?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/4298?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:40.527112+00:00",
+    "sha256": "b8e33fc2fd3e41c6a7f6ac52a086f1b5b62653d46d3bfbdaad51507a8323f068"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/4673?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/4673?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:39.075693+00:00",
+    "sha256": "5e089c44bdcfb9077952c206fb68222db1cfddd5d128e279a33fd8ca12f400bb"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/490?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/490?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:56.374017+00:00",
+    "sha256": "980df9e9f99fd29c5242f64d220faf04039103e04bd23712c9fc9f537d253dfb"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/5366?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/5366?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:37.622916+00:00",
+    "sha256": "aae3b5d20d7a50be6e2c1450aaee73082a23188829528b3b1ead97abd113b7cb"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/575?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/575?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:54.942742+00:00",
+    "sha256": "1c90f0a2242d58d1d807c20ccae3855fcd7749f7646a6da207ba0129d1f972e8"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/742?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/742?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:53.504987+00:00",
+    "sha256": "817a804eb31b54de0abb15138b637f32d161d1db76d28ffc755b45a31680a4ed"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/7445?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/7445?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:36.192124+00:00",
+    "sha256": "d7d2a1cd78ef82e2ad0cb7486761eb33998425f10cdc6b6c7fb8c980a2cbc0d8"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/8732?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/8732?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:34.744291+00:00",
+    "sha256": "4dbbd238a3cecee5f26525bf20fe047e059546e6e1f5aabd1c6a7291de6a422c"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9150?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9150?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:33.300980+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/953?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/953?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:07.852717+00:00",
+    "sha256": "42d4989f5769ca0adc8bdcb96b2e2be44c5a6ef9971c27eb1af7e60155e92c79"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/960?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/960?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:53:59.249413+00:00",
+    "sha256": "ffaaae03a835421de54e1e2e3d1ada59fd5c4dc6d86fff2948dd1d98b124da99"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9875?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9875?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:43.205128+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9876?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9876?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:41.793716+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9877?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9877?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:40.386951+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9878?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9878?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:38.996816+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9879?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9879?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:37.598386+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9880?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9880?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:36.185772+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9881?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9881?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:34.782834+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9882?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9882?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:33.365029+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9883?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9883?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:31.962392+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9884?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9884?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:30.532450+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9885?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9885?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:29.115908+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9886?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9886?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:27.709151+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9887?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9887?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:26.299510+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9888?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9888?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:24.861652+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9889?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9889?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:23.437405+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9890?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9890?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:22.013782+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9891?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9891?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:20.616530+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9892?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9892?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:19.223013+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9893?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9893?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:17.834172+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9894?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9894?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:16.434048+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9895?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9895?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:15.028776+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/api/contest/public/search/contest/9896?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "resolved_url": "https://icpc.global/api/contest/public/search/contest/9896?q=proj:rank,institution,teamName,problemsSolved,totalTime,lastProblemTime,medalCitation%3B&page=1&size=1000",
+    "retrieved_utc": "2026-12-30T22:54:13.605049+00:00",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "url": "https://icpc.global/worldfinals/scoreboard/2023/scoreboards/46/index.html",
+    "resolved_url": "https://icpc.global/worldfinals/scoreboard/2023/scoreboards/46/index.html",
+    "retrieved_utc": "2026-12-30T22:57:40.437373+00:00",
+    "sha256": "f2861b3741edfdfa5d60682b6553a908528c7aa2c6909eda5c54b6ae748300e9"
+  },
+  {
+    "url": "https://icpc.global/worldfinals/scoreboard/2023/scoreboards/47/index.html",
+    "resolved_url": "https://icpc.global/worldfinals/scoreboard/2023/scoreboards/47/index.html",
+    "retrieved_utc": "2026-12-30T22:57:41.598938+00:00",
+    "sha256": "6b08faa4f8ee431ebcd4ea4abf6d4468978c76148467646139c2cd1d1441dd5a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202012.html",
+    "resolved_url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202012.html",
+    "retrieved_utc": "2026-12-30T23:11:52.855920+00:00",
+    "sha256": "7780b6a37bda681ab4b16c066f8d9612c266db42c2cd0f8d82bd0cb47f053e18"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202013.html",
+    "resolved_url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202013.html",
+    "retrieved_utc": "2026-12-30T23:12:18.747168+00:00",
+    "sha256": "4bc593b02e52e8f884f37b273f6c1e1cc8f98f6bdc31c80136ba6be15fa9efd9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202014.html",
+    "resolved_url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202014.html",
+    "retrieved_utc": "2026-12-30T23:12:19.493563+00:00",
+    "sha256": "dbfb2b8bc7cd0af9a25fadada80620b96e194cb9362cd350bf612faa0d9a40eb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202015.html",
+    "resolved_url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202015.html",
+    "retrieved_utc": "2026-12-30T23:12:20.260671+00:00",
+    "sha256": "b789f33d6505e1a38534fe5cd6f9a411fa60c686d3669537eb6384bc74e5a620"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202016.html",
+    "resolved_url": "https://raw.githubusercontent.com/RickdeBoer/ICPC-Scoreboards/a119576ec5329fea9ccf6e966e70a22d95c7c4dc/data/raw%20data/World%20Finals/World%20Finals%202016.html",
+    "retrieved_utc": "2026-12-30T23:12:21.012214+00:00",
+    "sha256": "2d876206fe4bf4631086def50c87cd5eae7b279fac64f502d7e3c9504a3e68bc"
+  },
+  {
+    "url": "https://worldfinals.icpc.global/scoreboard/2025/finals/index.html",
+    "resolved_url": "https://worldfinals.icpc.global/scoreboard/2025/finals/index.html",
+    "retrieved_utc": "2026-12-30T22:57:44.663258+00:00",
+    "sha256": "dec8a18bcee5aefee60c09e58429c090ae0d21703f984d30d2980d08444b0100"
+  },
+  {
+    "url": "https://www.domjudge.org/scoreboard/wf2018/",
+    "resolved_url": "https://www.domjudge.org/scoreboard/wf2018/",
+    "retrieved_utc": "2026-12-30T22:57:35.934128+00:00",
+    "sha256": "e83ae3599200768a2e80381d62946ee974273f8a5fd55652c996406f080864ad"
+  },
+  {
+    "url": "https://www.domjudge.org/scoreboard/wf2019/",
+    "resolved_url": "https://www.domjudge.org/scoreboard/wf2019/",
+    "retrieved_utc": "2026-12-30T22:57:37.088770+00:00",
+    "sha256": "02a828a4bc535578772a79b67681f7d26d04d5825b3a4b488bb88855ffac828d"
+  },
+  {
+    "url": "https://www.domjudge.org/scoreboard/wf2020/",
+    "resolved_url": "https://www.domjudge.org/scoreboard/wf2020/",
+    "retrieved_utc": "2026-12-30T22:57:38.197400+00:00",
+    "sha256": "073572ce4f585a2fccc6f83a12d065016a64b0100c2c84670c5fc1e7e5833f20"
+  },
+  {
+    "url": "https://www.domjudge.org/scoreboard/wf2021/",
+    "resolved_url": "https://www.domjudge.org/scoreboard/wf2021/",
+    "retrieved_utc": "2026-12-30T22:57:39.429826+00:00",
+    "sha256": "3bb94d6db4d28b6c6e6a9fedae85696a96ae2d1be4b41fb0f6203122ea61708d"
+  },
+  {
+    "url": "https://www.kiv.zcu.cz/~netrvalo/acm/Finale05.htm",
+    "resolved_url": "https://www.kiv.zcu.cz/~netrvalo/acm/Finale05.htm",
+    "retrieved_utc": "2026-12-30T23:10:53.463299+00:00",
+    "sha256": "aabe24e59346a3610b2f5004257789c8fb8b71a7c1bc8755907252a9008eadda"
+  },
+  {
+    "url": "https://zibada.guru/finals/2011/standings.js",
+    "resolved_url": "https://zibada.guru/finals/2011/standings.js",
+    "retrieved_utc": "2026-12-30T23:11:52.112787+00:00",
+    "sha256": "6f061be577364f4d3df2bfab98fec270419fdd437ed180b4a59e4b683297e272"
+  },
+  {
+    "url": "https://zibada.guru/finals/2024/standings.js",
+    "resolved_url": "https://zibada.guru/finals/2024/standings.js",
+    "retrieved_utc": "2026-12-30T23:00:07.895138+00:00",
+    "sha256": "cad84176a74a9783bf7f76837570392e0b8b211bdf8e800a8f77d8b67cbc0bee"
+  },
+  {
+    "url": "https://zibada.guru/finals/2024/teams.js",
+    "resolved_url": "https://zibada.guru/finals/2024/teams.js",
+    "retrieved_utc": "2026-12-30T23:00:06.933486+00:00",
+    "sha256": "539ad9ba277e472a2224f3ece521a4cd646a7981bb1811e664aa1c6cebaed836"
+  }
+]

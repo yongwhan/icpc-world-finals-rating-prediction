@@ -1,0 +1,32 @@
+edition,region,included,teams
+2022,Africa and Arab,False,10
+2022,Africa and Arab,True,5
+2022,Asia East,False,8
+2022,Asia East,True,9
+2022,Asia Pacific,False,5
+2022,Asia Pacific,True,12
+2022,Asia West,False,2
+2022,Asia West,True,12
+2022,Europe,False,6
+2022,Europe,True,8
+2022,Latin America,False,4
+2022,Latin America,True,13
+2022,North America,False,6
+2022,North America,True,8
+2022,Northern Eurasia,False,2
+2022,Northern Eurasia,True,14
+2023,Africa and Arab,False,6
+2023,Africa and Arab,True,6
+2023,Asia East,False,10
+2023,Asia East,True,5
+2023,Asia Pacific,False,9
+2023,Asia Pacific,True,9
+2023,Asia West,True,16
+2023,Europe,False,8
+2023,Europe,True,11
+2023,Latin America,False,5
+2023,Latin America,True,13
+2023,North America,False,5
+2023,North America,True,12
+2023,Northern Eurasia,False,4
+2023,Northern Eurasia,True,11
