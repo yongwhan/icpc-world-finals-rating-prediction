@@ -16,7 +16,9 @@ make reproduce PYTHON=.venv/bin/python
 
 ### Read the reproduced results
 
-Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) for the frozen analysis. [GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout and checks the regenerated CSV and LaTeX tables against their committed versions. It also regenerates both figures. The test suite independently checks the point estimates and both interval endpoints for Kendall’s tau-b, including the placement-weighted sensitivity analysis. That check uses the frozen public team matrix and the analysis seed.
+Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) to reproduce the original release tables. Use the `main` branch for the subsequent placement-weighted sensitivity analysis and the independent checks of Kendall's tau-b estimates and interval endpoints. The table below describes outputs on `main`.
+
+[GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout, compares the regenerated CSV and LaTeX tables with their committed versions, and regenerates both figures.
 
 | Result | Where to check |
 | --- | --- |
@@ -49,3 +51,16 @@ The optional public [API snapshot](https://codeforces.com/topic/158208/en1?mobil
 ## Interpretation
 
 The uncertainty calculation is paired. All appearances connected by a recurring verified contestant share a bootstrap weight, and correlations are calculated within each edition. Intervals describe uncertainty conditional on the observed editions and linkage sample. The complete-case coverage and selection tables are needed when interpreting any ranking difference. The comparison is retrospective and involves no model fitting.
+
+## Contribute a correction
+
+For a reproducibility issue, include the commit or tag, the command, the Python version, and the affected table and edition. Use aggregate output or a synthetic example in public reports. Keep contestant-level linkage records, raw histories, and source caches local as described in the [data access and reuse terms](DATA_LICENSE.md).
+
+For an analysis change, run the public reproduction in your branch and inspect the numerical diff before opening a pull request.
+
+```sh
+make reproduce PYTHON=.venv/bin/python
+git diff -- results/tables results/latex
+```
+
+If the change should preserve results, the diff should be empty. If it changes an estimate, explain which inputs or calculation changed and include the corresponding regenerated tables in the pull request.
