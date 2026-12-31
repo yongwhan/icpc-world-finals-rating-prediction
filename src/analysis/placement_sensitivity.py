@@ -26,11 +26,11 @@ def placement_sensitivity(sample, placement):
 
     for edition, teams in sample.groupby("edition"):
         bands = counts.loc[edition].reindex(BANDS, fill_value=0)
-        if bands[True].eq(0).any():
-            continue
         linked = teams.placement_group.value_counts().reindex(BANDS, fill_value=0)
         if not np.array_equal(bands[True], linked):
             raise ValueError(f"Placement counts disagree with the analysis matrix in {edition}")
+        if linked.eq(0).any():
+            continue
 
         # Fixed weights give each quarter its share of the official ranked field.
         calibration = teams.placement_group.map(bands.sum(axis=1) / bands[True]).to_numpy(float)

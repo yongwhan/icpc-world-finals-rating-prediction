@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup
 from src.analysis.experiment import (component_labels, metric_vector, paired_counts,
                                      weighted_correlations)
 from src.analysis.manuscript_tables import make_tables
+from src.analysis.placement_sensitivity import placement_sensitivity
 from src.processing.assemble import complete_team, cutoff, performance, scoreboard_rows, select_rating
 
 
@@ -102,6 +103,16 @@ class FrozenOutputs(unittest.TestCase):
         self.assertEqual(a.groupby("edition").size().to_dict(), comparable.complete_cases.to_dict())
         self.assertTrue(a.groupby("edition").field_n.nunique().eq(1).all())
         self.assertTrue(np.all(a.field_n.to_numpy() == a.edition.map(comparable.ranked_teams)))
+
+    def test_placement_mismatch_cannot_drop_an_edition(self):
+        placement = pd.read_csv("data/processed/selection_placement.csv")
+        eligible = pd.read_csv("results/tables/placement_sensitivity.csv").edition.iloc[0]
+        edition = int(eligible)
+        linked = placement.index[(placement.edition == edition) & placement.included]
+        self.assertEqual(len(linked), 4)
+        placement.loc[linked[0], "teams"] = 0
+        with self.assertRaisesRegex(ValueError, f"Placement counts disagree .* {edition}"):
+            placement_sensitivity(self.sample, placement)
 
     def test_private_audit_when_present(self):
         path = Path(".private/members.csv")
