@@ -1,4 +1,7 @@
 import unittest
+from itertools import combinations
+from math import sqrt
+from statistics import mean
 from datetime import datetime
 from pathlib import Path
 from unittest.mock import patch
@@ -102,6 +105,33 @@ class FrozenOutputs(unittest.TestCase):
         self.assertEqual(a.groupby("edition").size().to_dict(), comparable.complete_cases.to_dict())
         self.assertTrue(a.groupby("edition").field_n.nunique().eq(1).all())
         self.assertTrue(np.all(a.field_n.to_numpy() == a.edition.map(comparable.ranked_teams)))
+
+    def test_primary_tau_with_independent_pair_counts(self):
+        def tau(scores, placements):
+            concordance = score_pairs = placement_pairs = 0
+            for (x1, y1), (x2, y2) in combinations(zip(scores, placements), 2):
+                score_order = int(x1 > x2) - int(x1 < x2)
+                placement_order = int(y1 < y2) - int(y1 > y2)
+                concordance += score_order * placement_order
+                score_pairs += score_order != 0
+                placement_pairs += placement_order != 0
+            return concordance / sqrt(score_pairs * placement_pairs)
+
+        reported = pd.read_csv("results/tables/primary.csv").set_index("edition")
+        effects = []
+        for edition, teams in self.sample.groupby("edition"):
+            tau_max = tau(teams.score_max, teams["rank"])
+            # Three integer ratings give an exact numerator for each team mean.
+            tau_mean = tau((teams.score_mean * 3).round().astype(int), teams["rank"])
+            effect = tau_mean - tau_max
+            row = reported.loc[str(edition)]
+            self.assertEqual(row.n, len(teams))
+            self.assertAlmostEqual(row.tau_max, tau_max, places=9)
+            self.assertAlmostEqual(row.tau_mean, tau_mean, places=9)
+            self.assertAlmostEqual(row.delta_tau, effect, places=9)
+            effects.append(effect)
+        self.assertEqual(reported.loc["Macro", "editions"], len(effects))
+        self.assertAlmostEqual(reported.loc["Macro", "delta_tau"], mean(effects), places=9)
 
     def test_private_audit_when_present(self):
         path = Path(".private/members.csv")
