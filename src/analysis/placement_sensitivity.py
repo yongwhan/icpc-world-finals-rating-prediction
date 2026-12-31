@@ -29,6 +29,8 @@ def placement_sensitivity(sample, placement):
         linked = teams.placement_group.value_counts().reindex(BANDS, fill_value=0)
         if not np.array_equal(bands[True], linked):
             raise ValueError(f"Placement counts disagree with the analysis matrix in {edition}")
+        if bands.to_numpy().sum() != teams.field_n.iat[0]:
+            raise ValueError(f"Placement totals disagree with the ranked field in {edition}")
         if linked.eq(0).any():
             continue
 

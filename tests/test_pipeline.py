@@ -114,6 +114,15 @@ class FrozenOutputs(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, f"Placement counts disagree .* {edition}"):
             placement_sensitivity(self.sample, placement)
 
+    def test_placement_counts_match_ranked_field(self):
+        placement = pd.read_csv("data/processed/selection_placement.csv")
+        eligible = pd.read_csv("results/tables/placement_sensitivity.csv").edition.iloc[0]
+        edition = int(eligible)
+        excluded = placement.index[placement.edition.eq(edition) & ~placement.included]
+        placement.loc[excluded[0], "teams"] += 1
+        with self.assertRaisesRegex(ValueError, f"Placement totals disagree .* {edition}"):
+            placement_sensitivity(self.sample, placement)
+
     def test_private_audit_when_present(self):
         path = Path(".private/members.csv")
         if not path.exists():
