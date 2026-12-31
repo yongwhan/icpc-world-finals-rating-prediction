@@ -22,6 +22,7 @@ freeze:
 
 analysis: data
 	$(PYTHON) -m src.analysis.experiment
+	$(PYTHON) -m src.analysis.placement_sensitivity
 
 figures: analysis
 	$(PYTHON) -m src.analysis.figures
