@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: Cite the version used to regenerate your results.
 title: "Can Individual Ratings Predict ICPC Team Success? A Comparison of Maximum and Mean Codeforces Ratings"
 type: software
-version: 1.0.0
-date-released: 2026-12-30
+version: 1.1.0
+date-released: 2026-12-31
 authors:
   - family-names: Lim
     given-names: Christian Yongwhan
