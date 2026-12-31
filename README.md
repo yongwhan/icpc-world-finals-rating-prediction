@@ -16,7 +16,7 @@ make reproduce PYTHON=.venv/bin/python
 
 ### Read the reproduced results
 
-Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) to reproduce the original release tables. Use the `main` branch for the subsequent placement-weighted sensitivity analysis and the independent checks of Kendall's tau-b estimates and interval endpoints. The table below describes outputs on `main`.
+Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) to reproduce the original release tables. Version 1.1.0 adds the placement-weighted sensitivity analysis and independent checks of Kendall's tau-b estimates and interval endpoints. The table below describes the outputs included in v1.1.0. Choose the version to cite from the [release list](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases).
 
 [GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout, compares the regenerated CSV and LaTeX tables with their committed versions, and regenerates both figures.
 
