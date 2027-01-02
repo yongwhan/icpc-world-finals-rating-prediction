@@ -17,7 +17,7 @@ See the [primary table](results/tables/primary.csv) and the [edition-level plot 
 
 ## Reproduce the analysis
 
-Start in a checkout of the [v1.1.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.1.0) to reproduce the tables described below. Python 3.12 and make are required. Create an isolated environment from the pinned requirements. The public reproduction uses the frozen inputs included in the release and requires no source-account lookup or acquisition cache.
+Run the following commands from the maintained repository checkout. Python 3.12 and make are required. The analysis uses frozen inputs and requires no source-account lookup or acquisition cache. For archival reproduction with the original dependency versions, use the [v1.1.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.1.0).
 
 ```sh
 python3.12 -m venv .venv
