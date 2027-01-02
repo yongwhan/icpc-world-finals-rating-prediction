@@ -2,9 +2,22 @@
 
 This study compares two fixed ways of aggregating individual Codeforces ratings for International Collegiate Programming Contest (ICPC) World Finals teams. Each team has three contestants. The response is normalized within-edition placement. The primary estimate is the equal-edition mean difference in Kendall's tau-b, using the same complete cases for the two scoring rules.
 
+## Main result
+
+The v1.1.0 analysis includes 1,174 of 1,900 ranked team appearances (61.8%) across 15 editions from 2011 through 2025. The mean-rating rule had slightly higher rank agreement when editions were weighted equally, and slightly lower agreement when weighted by the number of included teams. Both paired 95% intervals include zero.
+
+| Measure | Equal editions (primary) | By included team count |
+| --- | ---: | ---: |
+| Maximum rating τ-b | 0.571 | 0.606 |
+| Mean rating τ-b | 0.580 | 0.603 |
+| Mean minus maximum | +0.009 | −0.003 |
+| Paired 95% interval | [−0.021, 0.045] | [−0.024, 0.016] |
+
+See the [primary table](results/tables/primary.csv) and the [edition-level plot with a text description](results/figures/README.md#difference-in-kendalls-tau-b). The comparison is retrospective and uses teams with three verified pre-contest ratings. Missing ratings or roster links can affect which teams enter the analysis. The intervals are conditional on the observed editions and included sample, so generalization to other teams or future finals remains uncertain.
+
 ## Reproduce the analysis
 
-Start in a checkout of the [v1.1.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.1.0) to reproduce the tables described below. Python 3.12 and make are required. Create an isolated environment from the pinned requirements.
+Run the following commands from the maintained repository checkout. Python 3.12 and make are required. The analysis uses frozen inputs and requires no source-account lookup or acquisition cache. For archival reproduction with the original dependency versions, use the [v1.1.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.1.0).
 
 ```sh
 python3.12 -m venv .venv
@@ -30,7 +43,7 @@ Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-pr
 | Rating bands and sensitivity checks | Use [`results/tables/subgroups.csv`](results/tables/subgroups.csv) for rating bands under both grouping rules and [`results/tables/robustness.csv`](results/tables/robustness.csv) for edition restrictions and the probable-link check. |
 | Placement imbalance sensitivity | Use [`results/tables/placement_sensitivity.csv`](results/tables/placement_sensitivity.csv). The script gives each placement quarter its share of the full ranked field in editions with coverage in every quarter. Both columns use the same editions and teams. |
 
-The [data dictionary](DATA_DICTIONARY.md) explains the fields and denominators. The published inputs permit a full rerun of the statistical analysis. Individual link decisions and raw rating histories require the source-acquisition workflow and are governed by the [data access and reuse terms](DATA_LICENSE.md).
+The [data dictionary](DATA_DICTIONARY.md) explains the fields and denominators. The published inputs permit a full rerun of the statistical analysis. The test suite also recomputes the primary and placement-weighted estimates and intervals with a separate pairwise implementation. These are computational cross-checks within this project. Individual link decisions and raw rating histories require the source-acquisition workflow and are governed by the [data access and reuse terms](DATA_LICENSE.md).
 
 ## Rebuild the data from public sources
 
