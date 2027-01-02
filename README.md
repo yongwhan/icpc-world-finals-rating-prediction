@@ -18,7 +18,7 @@ make reproduce PYTHON=.venv/bin/python
 
 Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) to reproduce the original release tables. Version 1.1.0 adds the placement-weighted sensitivity analysis and independent checks of Kendall's tau-b estimates and interval endpoints. The table below describes the outputs included in v1.1.0. Choose the version to cite from the [release list](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases).
 
-[GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout. With the pinned dependencies it checks the regenerated CSV, LaTeX, PDF and PNG files byte-for-byte against the committed outputs. Use the [text descriptions and figure data](results/figures/README.md) to read the plots without the PDFs.
+[GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout. It compares the regenerated CSVs and LaTeX fragments with the committed files on Linux and macOS. The byte-for-byte PDF and PNG comparison uses arm64 macOS 15 and Python 3.12.13 with the pinned dependencies, matching the rendering environment used to verify the published figures. Use the [text descriptions and figure data](results/figures/README.md) to read the plots without the PDFs.
 
 | Result | Where to check |
 | --- | --- |
@@ -63,4 +63,4 @@ make reproduce PYTHON=.venv/bin/python
 git diff -- results/tables results/latex results/figures
 ```
 
-If the change should preserve the published outputs, the diff should be empty. For an intentional change, explain what changed and include the corresponding regenerated outputs. Update the [figure descriptions](results/figures/README.md) when the visual or numerical interpretation changes.
+Expect CSV and LaTeX output to be unchanged for a result-preserving edit. Check figure bytes using the macOS rendering environment above. For an intentional change, explain what changed and include the corresponding regenerated outputs. Update the [figure descriptions](results/figures/README.md) when the visual or numerical interpretation changes.
