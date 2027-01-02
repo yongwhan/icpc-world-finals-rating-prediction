@@ -4,7 +4,7 @@ This study compares two fixed ways of aggregating individual Codeforces ratings 
 
 ## Reproduce the analysis
 
-Python 3.12 and make are required. Create an isolated environment from the pinned requirements.
+Start in a checkout of the [v1.1.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.1.0) to reproduce the tables described below. Python 3.12 and make are required. Create an isolated environment from the pinned requirements.
 
 ```sh
 python3.12 -m venv .venv
@@ -22,13 +22,13 @@ Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-pr
 
 | Result | Where to check |
 | --- | --- |
-| Complete-case count and edition coverage | Use the 2011–2025 rows of `data/metadata/coverage.csv`. Divide the sum of `complete_cases` by the sum of `ranked_teams`. |
-| Equal-edition rank agreement and paired interval | Use the `Macro` row of `results/tables/primary.csv`. The `Weighted` row weights by the number of included teams. |
-| Correct order when the predictions reverse | Use the `Overall` row of `results/tables/disagreement.csv` for the pooled shares. For the equal-edition mean-rule share, average `mean_fraction` over the 15 edition rows. |
-| Frequency of opposite predicted orders | Divide `opposite_predictions` in the `Overall` row by the sum of n × (n − 1) / 2 across editions, with n from the edition rows. |
-| Placement and geographic coverage | For placement and continent, select 2011–2025 in the corresponding `data/processed/selection_*.csv` file. In each group, divide included teams by the sum of included and excluded teams. Qualification regions use `selection_official_regions.csv` for 2022–2023. |
-| Rating bands and sensitivity checks | Use `results/tables/subgroups.csv` for rating bands under both grouping rules and `results/tables/robustness.csv` for edition restrictions and the probable-link check. |
-| Placement imbalance sensitivity | Use `results/tables/placement_sensitivity.csv`. The script gives each placement quarter its share of the full ranked field in editions with coverage in every quarter. Both columns use the same editions and teams. |
+| Complete-case count and edition coverage | Use the 2011–2025 rows of [`data/metadata/coverage.csv`](data/metadata/coverage.csv). Divide the sum of `complete_cases` by the sum of `ranked_teams`. |
+| Equal-edition rank agreement and paired interval | Use the `Macro` row of [`results/tables/primary.csv`](results/tables/primary.csv). The `Weighted` row weights by the number of included teams. |
+| Correct order when the predictions reverse | Use the `Overall` row of [`results/tables/disagreement.csv`](results/tables/disagreement.csv) for the pooled shares. For the equal-edition mean-rule share, average `mean_fraction` over the 15 edition rows. |
+| Frequency of opposite predicted orders | Divide `opposite_predictions` in the `Overall` row by the number of within-edition complete-case pairs. Sum n × (n − 1) / 2 using `n` from each edition row of [the disagreement table](results/tables/disagreement.csv). |
+| Placement and geographic coverage | Select 2011–2025 in the [placement](data/processed/selection_placement.csv) or [continent](data/processed/selection_geography.csv) table. Divide included teams by the sum of included and excluded teams for each group. Use the [qualification region table](data/processed/selection_official_regions.csv) for 2022–2023. |
+| Rating bands and sensitivity checks | Use [`results/tables/subgroups.csv`](results/tables/subgroups.csv) for rating bands under both grouping rules and [`results/tables/robustness.csv`](results/tables/robustness.csv) for edition restrictions and the probable-link check. |
+| Placement imbalance sensitivity | Use [`results/tables/placement_sensitivity.csv`](results/tables/placement_sensitivity.csv). The script gives each placement quarter its share of the full ranked field in editions with coverage in every quarter. Both columns use the same editions and teams. |
 
 The [data dictionary](DATA_DICTIONARY.md) explains the fields and denominators. The published inputs permit a full rerun of the statistical analysis. Individual link decisions and raw rating histories require the source-acquisition workflow and are governed by the [data access and reuse terms](DATA_LICENSE.md).
 
