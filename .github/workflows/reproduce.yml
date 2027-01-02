@@ -23,6 +23,8 @@ jobs:
       - name: Install pinned dependencies
         run: python -m pip install -r requirements.txt
       - name: Regenerate public results and run tests
-        run: make reproduce PYTHON=python
-      - name: Compare regenerated numerical outputs
-        run: git diff --exit-code -- results/tables results/latex
+        run: |
+          rm -- results/figures/kendall_difference.{pdf,png} results/figures/rating_vs_placement.{pdf,png}
+          make reproduce PYTHON=python
+      - name: Compare regenerated tables, manuscript fragments, and figures
+        run: git diff --exit-code -- results/tables results/latex results/figures

@@ -18,7 +18,7 @@ make reproduce PYTHON=.venv/bin/python
 
 Use the [v1.0.0 release](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases/tag/v1.0.0) at [commit f73bb15](https://github.com/yongwhan/icpc-world-finals-rating-prediction/tree/f73bb15abd6c515858d5210cac1be953a291f2e8) to reproduce the original release tables. Version 1.1.0 adds the placement-weighted sensitivity analysis and independent checks of Kendall's tau-b estimates and interval endpoints. The table below describes the outputs included in v1.1.0. Choose the version to cite from the [release list](https://github.com/yongwhan/icpc-world-finals-rating-prediction/releases).
 
-[GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout, compares the regenerated CSV and LaTeX tables with their committed versions, and regenerates both figures.
+[GitHub Actions](https://github.com/yongwhan/icpc-world-finals-rating-prediction/actions/workflows/reproduce.yml) runs the public reproduction from a fresh checkout. With the pinned dependencies it checks the regenerated CSV, LaTeX, PDF and PNG files byte-for-byte against the committed outputs. Use the [text descriptions and figure data](results/figures/README.md) to read the plots without the PDFs.
 
 | Result | Where to check |
 | --- | --- |
@@ -56,11 +56,11 @@ The uncertainty calculation is paired. All appearances connected by a recurring 
 
 For a reproducibility issue, include the commit or tag, the command, the Python version, and the affected table and edition. Use aggregate output or a synthetic example in public reports. Keep contestant-level linkage records, raw histories, and source caches local as described in the [data access and reuse terms](DATA_LICENSE.md).
 
-For an analysis change, run the public reproduction in your branch and inspect the numerical diff before opening a pull request.
+For an analysis or plotting change, run the public reproduction in your branch and inspect the output diff before opening a pull request.
 
 ```sh
 make reproduce PYTHON=.venv/bin/python
-git diff -- results/tables results/latex
+git diff -- results/tables results/latex results/figures
 ```
 
-If the change should preserve results, the diff should be empty. If it changes an estimate, explain which inputs or calculation changed and include the corresponding regenerated tables in the pull request.
+If the change should preserve the published outputs, the diff should be empty. For an intentional change, explain what changed and include the corresponding regenerated outputs. Update the [figure descriptions](results/figures/README.md) when the visual or numerical interpretation changes.
