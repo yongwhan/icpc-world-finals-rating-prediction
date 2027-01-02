@@ -6,10 +6,12 @@ This study compares two fixed ways of aggregating individual Codeforces ratings 
 
 The v1.1.0 analysis includes 1,174 of 1,900 ranked team appearances (61.8%) across 15 editions from 2011 through 2025. The mean-rating rule had slightly higher rank agreement when editions were weighted equally, and slightly lower agreement when weighted by the number of included teams. Both paired 95% intervals include zero.
 
-| Edition weighting | Maximum rating τ-b | Mean rating τ-b | Difference (mean minus maximum) | Paired 95% interval |
-| --- | ---: | ---: | ---: | ---: |
-| Equal (primary) | 0.571 | 0.580 | +0.009 | [−0.021, 0.045] |
-| By included team count | 0.606 | 0.603 | −0.003 | [−0.024, 0.016] |
+| Measure | Equal editions (primary) | By included team count |
+| --- | ---: | ---: |
+| Maximum rating τ-b | 0.571 | 0.606 |
+| Mean rating τ-b | 0.580 | 0.603 |
+| Mean minus maximum | +0.009 | −0.003 |
+| Paired 95% interval | [−0.021, 0.045] | [−0.024, 0.016] |
 
 See the [primary table](results/tables/primary.csv) and the [edition-level plot with a text description](results/figures/README.md#difference-in-kendalls-tau-b). The comparison is retrospective and uses teams with three verified pre-contest ratings. Missing ratings or roster links can affect which teams enter the analysis. The intervals are conditional on the observed editions and included sample, so generalization to other teams or future finals remains uncertain.
 
